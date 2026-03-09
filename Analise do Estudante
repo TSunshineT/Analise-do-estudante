@@ -1,0 +1,31 @@
+# Análise do estudante 
+print("Boletins")
+acessar = input("Você deseja ver seu boletim?(S/N):")
+
+if acessar == "S":
+    print("Acessado!")
+else:
+    print("Acesso negado!")
+    exit()
+    
+nome = input("insira seu nome:")
+idade = int(input("insira sua idade:"))
+nota = float(input("insira sua nota:"))
+
+# Categoria por idade
+
+if idade >=18:
+    print("Categoria: adulto(a)")
+elif idade <=18 and idade >=15:
+    print("Categoria: adolescente")
+else:
+    print("Categoria: criança")
+
+# Categoria por nota
+if nota >= 8.5:
+    print("Nota:Excelente ⭐")
+elif nota <= 8.5 and nota >= 5:
+    print("Nota:Aprovado(a)✅")
+else:
+    print("reprovado(a)🚫")
+exit()
